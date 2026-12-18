@@ -1,0 +1,33 @@
+body {
+    font: 18px/1.6 system-ui, sans-serif;
+    margin: 0;
+    color: #17212b;
+}
+
+header,
+main {
+    max-width: 56rem;
+    margin: auto;
+    padding: 1rem;
+}
+
+.card {
+    padding: 1rem;
+    background: #f4f4f4;
+    border-radius: 8px;
+}
+
+@media (max-width: 600px) {
+    body {
+        font-size: 16px;
+    }
+
+    header,
+    main {
+        padding: 0.75rem;
+    }
+
+    .card {
+        padding: 0.75rem;
+    }
+}
