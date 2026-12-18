@@ -18,14 +18,6 @@ I created a simple personal portfolio webpage using HTML and CSS to showcase my 
 - HTML5
 - CSS3
 
-## 📸 Screenshots
-
-### Desktop View
-![Desktop Screenshot](desktop.png)
-
-### Mobile View
-![Mobile Screenshot](mobile.png)
-
 ## 📂 Project Structure
 
 ```text
